@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "step-to-svg": {
+      "command": "/Applications/Step to SVG Pro Beta.app/Contents/Resources/engine/python/bin/python3",
+      "args": ["/Applications/Step to SVG Pro Beta.app/Contents/Resources/engine/mcpserver.py"]
+    }
+  }
+}

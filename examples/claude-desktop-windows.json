@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "step-to-svg": {
+      "command": "cmd",
+      "args": ["/c", "C:\\Users\\YOUR-NAME\\AppData\\Local\\StepToSVG\\step-to-svg-mcp.cmd"]
+    }
+  }
+}
